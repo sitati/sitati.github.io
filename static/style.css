@@ -59,3 +59,30 @@
   font-weight: 500;
   color: var(--text-color, #E4E6EB);
 }
+
+/* Hero CV text link under the email button (3a, layouts/partials/sections/hero/index.html) */
+#hero .hero-cv { margin: 0.75rem 0 0; }
+#hero .hero-cv a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: var(--text-color, #E4E6EB);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+/* Finding C (2026-11-08): on phones the theme's 40px subtitle took three lines and pushed the email button below a 667px fold */
+@media (max-width: 575.98px) {
+  #hero h2 { font-size: 28px; }
+}
+
+/* 3a / prototype F1: the email button is the hero's one filled accent button */
+#hero a.btn:not(.social-icon) {
+  background: #0D6EFD;
+  border-color: #0D6EFD;
+  color: #FFFFFF !important;
+}
+#hero a.btn:not(.social-icon):hover { background: #2A7BFF; }
+@media (max-width: 575.98px) {
+  #hero a.btn { margin-top: 1rem; }
+}

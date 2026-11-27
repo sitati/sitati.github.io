@@ -72,10 +72,14 @@ params:
     roundImage: false
     button:
       enable: true
-      name: "Download CV"
-      url: /peter_sitati_cv.pdf
-      download: true
+      name: "Email me what you need"
+      url: mailto:peter.sitati@narstechnical.co.ke?subject=Work%20enquiry%20from%20sitati.github.io
+      download: false
       newPage: false
+    # 3a (2026-11-27, prototype XSzwM92Tdupj5hpVyjMpqH F1): CV drops to a text link under the email button
+    cvLink:
+      name: "CV (PDF)"
+      url: /peter_sitati_cv.pdf
     socialLinks:
       fontAwesomeIcons:
         - icon: fab fa-linkedin

@@ -36,6 +36,9 @@
                         {{- partial "sections/hero/social.html" . -}}
                     </div>
                 </div>
+                {{ with .Site.Params.hero.cvLink }}
+                <p class="hero-cv"><a href="{{ .url }}" download>{{ .name }}</a></p>
+                {{ end }}
             </div>
             <div class="col-lg-4 d-none d-lg-block">
                 <div class="row justify-content-center">
