@@ -89,3 +89,11 @@
   #hero a.btn { margin-top: 1rem; }
   #hero a.btn.social-icon { margin-top: 1rem; }
 }
+
+/* 1a (2026-11-27): time-zone and overlap line under the CV link */
+#hero .hero-tz { margin: 0.25rem 0 0; font-size: 0.9rem; color: var(--text-secondary-color, #B0B3B8); }
+
+/* 2b (2026-11-27): the NARS logo is black on transparent, invisible on the dark theme's circle; give that one icon a white disc and a readable size */
+#hero a.btn.social-icon:has(img),
+#hero a.btn.social-icon:has(img):hover { background-color: #FFFFFF !important; }
+#hero a.btn.social-icon img { width: 1.6em; }

@@ -80,6 +80,8 @@ params:
     cvLink:
       name: "CV (PDF)"
       url: /peter_sitati_cv.pdf
+    # 1a (2026-11-27, prototype XSzwM92Tdupj5hpVyjMpqH v7): overlap windows confirmed by Peter
+    availability: "Nairobi, UTC+3. Calls: a full working day with Europe, mornings in US East (until 13:00 New York)."
     socialLinks:
       fontAwesomeIcons:
         - icon: fab fa-linkedin
@@ -242,7 +244,14 @@ params:
     content: |-
       **How it starts:** in week one I ship a small working piece in your domain, fixed scope, quoted on the outcome. Tests, monitoring and a written change report come with it.
 
-      I'm always open to discussing new opportunities, partnerships, or innovative projects. Feel free to reach out!
+      **What to send:** any one of these is enough to start.
+
+      - What you need, in your own words
+      - Where it would run: your systems, your data
+      - A sample file or screenshot, if you have one
+      - When you need it by
+
+      Nairobi, UTC+3. Calls: a full working day with Europe, mornings in US East (until 13:00 New York).
 
       Email: peter.sitati@narstechnical.co.ke
     btnName: Email Me
