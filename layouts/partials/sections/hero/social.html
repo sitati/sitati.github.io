@@ -1,0 +1,24 @@
+{{/* Override of the theme partial: adds aria-label so the icon-only links have an accessible name (finding B, 2026-11-08) */}}
+<span>
+    {{ range .Site.Params.hero.socialLinks.fontAwesomeIcons }}
+    <span class="px-1">
+        <a href="{{ .url }}"
+            {{ if not (hasPrefix .url "#") }} target="_blank" {{ end }}
+            class="btn social-icon" aria-label="{{ .name }}"
+        >
+            <i class="{{ .icon }}" aria-hidden="true"></i>
+        </a>
+    </span>
+    {{ end }}
+
+    {{ range .Site.Params.hero.socialLinks.customIcons }}
+    <span class="px-1">
+        <a href="{{ .url }}"
+            {{ if not (hasPrefix .url "#") }} target="_blank" {{ end }}
+            class="btn social-icon" aria-label="{{ .name }}"
+        >
+            <img src="{{ .icon }}" alt="">
+        </a>
+    </span>
+    {{ end }}
+</span>

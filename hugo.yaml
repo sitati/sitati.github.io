@@ -79,13 +79,17 @@ params:
     socialLinks:
       fontAwesomeIcons:
         - icon: fab fa-linkedin
+          name: LinkedIn
           url: https://www.linkedin.com/in/peter-sitati-5848ab18
         - icon: fab fa-github
+          name: GitHub
           url: https://github.com/sitati
         - icon: fas fa-envelope
+          name: Email Peter
           url: mailto:peter.sitati@narstechnical.co.ke?subject=Work%20enquiry%20from%20sitati.github.io
       customIcons:
         - icon: /images/nars-icon.webp
+          name: NARS Technical Services
           url: https://www.narstechnical.co.ke
 
   # About
@@ -235,6 +239,8 @@ params:
       **How it starts:** in week one I ship a small working piece in your domain, fixed scope, quoted on the outcome. Tests, monitoring and a written change report come with it.
 
       I'm always open to discussing new opportunities, partnerships, or innovative projects. Feel free to reach out!
+
+      Email: peter.sitati@narstechnical.co.ke
     btnName: Email Me
     btnLink: mailto:peter.sitati@narstechnical.co.ke?subject=Work%20enquiry%20from%20sitati.github.io
 
