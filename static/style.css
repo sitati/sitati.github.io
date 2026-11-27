@@ -82,7 +82,10 @@
   border-color: #0D6EFD;
   color: #FFFFFF !important;
 }
-#hero a.btn:not(.social-icon):hover { background: #2A7BFF; }
+/* theme sets hover background with !important (index.css:158), so this needs it too */
+#hero a.btn:not(.social-icon):hover { background-color: #2A7BFF !important; }
+#hero a.btn:focus-visible { outline: 3px solid #F2B705; outline-offset: 2px; }
 @media (max-width: 575.98px) {
   #hero a.btn { margin-top: 1rem; }
+  #hero a.btn.social-icon { margin-top: 1rem; }
 }
