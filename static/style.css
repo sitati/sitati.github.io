@@ -94,6 +94,10 @@
 #hero .hero-tz { margin: 0.25rem 0 0; font-size: 0.9rem; color: var(--text-secondary-color, #B0B3B8); }
 
 /* 2b (2026-11-27): the NARS logo is black on transparent, invisible on the dark theme's circle; give that one icon a white disc and a readable size */
-#hero a.btn.social-icon:has(img),
-#hero a.btn.social-icon:has(img):hover { background-color: #FFFFFF !important; }
-#hero a.btn.social-icon img { width: 1.6em; }
+#hero a.btn.social-icon.custom-icon,
+#hero a.btn.social-icon.custom-icon:hover { background-color: #FFFFFF !important; }
+#hero a.btn.social-icon.custom-icon { width: 40px; height: 40px; padding: 4px; display: inline-flex; align-items: center; justify-content: center; vertical-align: middle; }
+#hero a.btn.social-icon.custom-icon img { width: 100%; max-width: 100%; }
+
+/* Contact is centred by the theme; keep the what-to-send list as a centred block with bullets beside their text */
+#contact ul { display: inline-block; text-align: left; }
